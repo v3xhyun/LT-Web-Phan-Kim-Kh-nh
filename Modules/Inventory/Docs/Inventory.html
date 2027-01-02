@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kho hàng · ERP.Core</title>
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;display:grid;grid-template-columns:232px minmax(0,1fr);color:#182e3f;background:#f5f7f9;font:14px/1.5 "Segoe UI",Arial,sans-serif}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #d9e1e7;border-radius:8px;padding:9px 13px;min-width:0}button,select{cursor:pointer}button:hover{filter:brightness(.95)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e7af56}button:disabled{opacity:.45;cursor:default}svg{width:18px;height:18px;flex-shrink:0;vertical-align:middle}aside{background:#102f36;color:#c0d4d8;min-height:100vh;padding:22px 14px;display:flex;flex-direction:column;gap:10px}.brand,.profile,.flex,header,.action,.product,.tabs,.head{display:flex;align-items:center;gap:10px}.brand{padding:0 10px 14px;font-size:21px;font-weight:700;color:white;letter-spacing:-.5px}.brand svg{color:#84e4c5;width:32px;height:32px}.brand em{font-style:normal;color:#80dbbd}nav{display:grid;gap:4px}nav small{padding:18px 12px 5px;font-size:10.5px;letter-spacing:1.3px;color:#91b1b4;font-weight:600}nav button{display:flex;align-items:center;text-align:left;gap:11px;background:none;border:none;padding:10px 12px;width:100%;white-space:nowrap}nav button:hover{background:#21454b}nav button[aria-current=true]{color:#eafff7;background:#205852;font-weight:600}nav button[aria-current=true] svg{color:#85efd0}.profile{margin-top:auto;padding:16px 8px 0;border-top:1px solid #34535b}.profile b{color:white}.avatar,.icon{width:38px;height:38px;background:#d6f4e9;color:#087260;border-radius:10px;display:grid;place-items:center;font-weight:bold}.avatar{border-radius:100%}header{background:white;border-bottom:1px solid #e0e6ea;justify-content:space-between;padding:15px 3.3%;color:#637582;font-size:13px;flex-wrap:wrap}header strong{color:#1b3b44}header select{padding:6px 10px}.sample{display:inline-flex;align-items:center;background:#fff5de;color:#8d5a13;border:1px solid #ffebc0;border-radius:20px;padding:4px 10px;font-size:12px}.sample:before,.badge:before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:7px}main{padding:28px 3.3% 15px;max-width:1600px;margin:auto}.head{justify-content:space-between;flex-wrap:wrap;margin-bottom:23px}h1,h2,p{margin:0}h1{font-size:28px;letter-spacing:-.7px}h2{font-size:17px}p,.sub{color:#617583;font-size:13px}p{margin:4px 0}.primary{background:#0a7563;color:white;border-color:#0a7563;font-weight:600}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:21px}.box,.card{background:white;border:1px solid #dee6eb;border-radius:14px;box-shadow:0 2px 4px #17333b03}.card{padding:18px}.card .flex{color:#526676;font-size:13px;font-weight:600;justify-content:space-between}.card b{display:block;font-size:31px;line-height:1.3;letter-spacing:-.8px;margin:5px 0}.card:last-child{background:#e4f6ef;color:#075745;border-color:#c8e7db}.card:last-child .icon{color:white;background:#11806b}.bar{height:5px;margin-top:13px;border-radius:4px;background:#e5eaf0;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent);border-radius:4px}.box{overflow:hidden}.toolbar{padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.filter{position:relative;flex:1;max-width:350px;min-width:165px}.filter svg{position:absolute;left:12px;top:12px;color:#667e8b}.filter input{padding-left:38px;width:100%}.tabs{padding:0 19px;border-bottom:1px solid #e4eaed;gap:23px;overflow:auto}.tabs button{border:none;border-bottom:2px solid transparent;border-radius:0;padding:14px 0;white-space:nowrap;color:#586b78}.tabs .active{color:#006c58;border-bottom-color:#008b73;font-weight:650}.tabs span{background:#eef4f5;border-radius:5px;padding:2px 6px;font-size:12px;margin-left:3px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:left}th,td{padding:14px 16px;border-block:1px solid #e8edf1}th{background:#f7f9fb;font-size:12px;color:#536979;text-align:left}td{font-size:13px}.number{text-align:right;font-variant-numeric:tabular-nums}.qty{font-weight:700;color:#086654;font-size:15px}.badge{font-size:12px;display:inline-flex;align-items:center;padding:4px 10px;border-radius:20px;color:#0c7255;background:#e6f7ef}.s1{color:#935b06;background:#fff3d8}.s2{color:#ae3840;background:#ffecee}.product{font-weight:600}.product small,.profile small{display:block;font-size:12px;font-weight:400;margin-top:2px}.product small{color:#607785}.link{background:none;border:none;padding:0;text-align:left}.link:hover{color:#078369;text-decoration:underline}.foot,footer{color:#607584;font-size:12px;padding:15px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}footer{padding:16px 0}.border{border-bottom:1px solid #dee6eb}.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:13px 0;border-bottom:1px solid #e8edf1}.row b{text-align:right}.pad{padding:22px}.stack{display:grid;gap:15px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}.pad label{display:grid;gap:6px;color:#415e6e;font-size:13px;font-weight:600}.muted{background:#eff7f6;padding:13px;border-radius:8px;color:#205b51}dialog{padding:0;border:0;border-radius:16px;width:min(465px,94vw);color:inherit}dialog::backdrop{background:#08263770}.close{padding:4px 10px;font-size:18px}output{display:block}.hint{padding:28px;text-align:center;color:#657885}.action{flex-wrap:wrap}.act{display:inline-flex;gap:8px;align-items:center}
+@media(max-width:1150px){body{grid-template-columns:200px minmax(0,1fr)}.card{padding:13px}.cards{gap:9px}.card .icon{width:29px;height:29px}td,th{padding:12px 10px}}
+@media(max-width:920px){body{display:block}aside{min-height:0;padding:12px}.profile,nav small{display:none}.brand{padding:0 5px}nav{display:flex;overflow:auto}.cards{grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr}header{padding:12px 3%}.head{gap:10px}main{padding-top:15px}h1{font-size:24px}.toolbar{padding:13px}.tabs{gap:16px}.card .flex{font-size:12px}.card b{font-size:25px}.card .sub{font-size:11px}.action{gap:6px}.pad{padding:16px}}
+@media(max-width:500px){header>.flex:first-child{display:none}header>.flex{width:100%;justify-content:space-between}.card .icon{display:none}.toolbar select,.filter{width:100%;max-width:none}.sample{font-size:11px}.tabs{padding:0 13px}.card{padding:12px}.head p{font-size:12px}}
+</style></head><body>
+<aside><div class="brand"></div><nav aria-label="Menu phân hệ"></nav><div class="profile"><div class="avatar">K</div><div><b>Khánh</b><small>Nhóm Inventory · Ca 2</small></div></div></aside>
+<div><header><div class="flex">Chuỗi cung ứng &nbsp; / &nbsp; <strong>Tồn kho</strong></div><div class="flex"><span class="sample">Dữ liệu minh họa</span><select id="role" aria-label="Vai trò mô phỏng"><option>Thủ kho</option><option>Quản lý kho</option><option>Nhân viên nghiệp vụ</option></select></div></header>
+<main><div class="head"><div><h1></h1><p id="lead"></p></div><div class="action" id="actions"></div></div><div id="body"></div><footer><span>ERP.Core &nbsp; / &nbsp; Inventory &nbsp; · &nbsp; Giao diện tuần 2</span><span>Chạy thử trên trình duyệt · Không ghi vào ERP</span></footer></main></div>
+<dialog><div class="pad"><div class="row"><h2 id="dt"></h2><button class="close" aria-label="Đóng">×</button></div><div id="detail"></div></div></dialog>
+<script>
+const $=s=>document.querySelector(s), paths={
+box:'M3 7l9-5 9 5v10l-9 5-9-5z M3 7l9 5 9-5 M12 12v10 M7.5 4.5l9 5',
+home:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+store:'M2 21V8l10-5 10 5v13H2z M6 21V11h12v10 M6 14h12 M6 17h12',
+in:'M12 3v12m-5-5 5 5 5-5 M4 15v6h16v-6',out:'M12 15V3m-5 5 5-5 5 5 M4 15v6h16v-6',
+transfer:'M3 7h18l-4-4 M21 17H3l4 4', count:'M9 5H5v17h14V5h-4 M9 3h6v4H9z M8 14l3 3 5-6',
+search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6',back:'M8 4 3 9l5 5M3 9h12a5 5 0 0 1 0 10h-4',
+chart:'M3 3v18h18 M6 15l4-5 4 2 7-8', alert:'M12 3 2 21h20z M12 10v4m0 3v.5',
+clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 6v6l4 2',lock:'M5 10h14v11H5z M8 10V7a4 4 0 0 1 8 0v3',check:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M8 12l3 3 6-6',plus:'M12 4v16M4 12h16',
+mouse:'M5 9a7 7 0 0 1 14 0v6a7 7 0 0 1-14 0z M12 6v4',screen:'M2 4h20v13H2z M12 17v4M7 21h10',key:'M2 6h20v12H2z M6 10h1m4 0h1m4 0h1M7 14h10',head:'M3 15v-3a9 9 0 0 1 18 0v3M3 13h4v7H3z M17 13h4v7h-4z'}
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[k]+'"/></svg>'
+$('.brand').innerHTML=icon('box')+'<span>ERP<em>.Core</em></span>'
+const menu=['Tổng quan','Sản phẩm','Kho và vị trí','Nhập kho','Đặt giữ và xuất','Chuyển kho','Kiểm kê','Truy vết lô','Hàng trả','Sổ biến động','Dự báo nhu cầu','Bất thường']
+const icons=['home','box','store','in','out','transfer','count','search','back','clock','chart','alert']
+$('nav').innerHTML=menu.map((name,i)=>({0:'DANH MỤC',3:'NGHIỆP VỤ',10:'HỖ TRỢ AI'}[i]?'<small>'+({0:'DANH MỤC',3:'NGHIỆP VỤ',10:'HỖ TRỢ AI'}[i])+'</small>':'')+'<button onclick="page('+i+')">'+icon(icons[i])+name+'</button>').join('')
+const stock=[
+['Bàn phím cơ K84','BP-084','Thiết bị nhập',0,'A-01',120,25,5,'key'],
+['Chuột không dây M2','CH-002','Thiết bị nhập',0,'A-02',48,40,2,'mouse'],
+['Màn hình IPS 24″','MH-024','Màn hình',1,'B-01',72,14,0,'screen'],
+['Tai nghe Studio H5','TN-005','Âm thanh',1,'B-02',18,15,3,'head'],
+['Bộ chia USB-C','HB-006','Phụ kiện',0,'C-01',64,10,4,'box'],
+['Bàn phím mini K61','BP-061','Thiết bị nhập',1,'C-02',30,20,2,'key'],
+['Loa để bàn S3','LO-003','Âm thanh',0,'D-01',35,8,0,'box'],
+['Màn hình LED 27″','MH-027','Màn hình',1,'D-02',24,6,1,'screen']]
+const warehouses=['Kho Hà Nội','Kho Bắc Ninh'],states=['Còn hàng','Sắp hết','Hết khả dụng'],avail=r=>r[5]-r[6]-r[7],statusOf=r=>avail(r)===0?2:avail(r)<=10?1:0
+const row=(a,b)=>'<div class="row"><span>'+a+'</span><b>'+b+'</b></div>',option=(x,i)=>'<option value="'+i+'">'+x+'</option>',cols=(a,b)=>'<div class="pair"><section class="box pad stack">'+a+'</section><section class="box pad stack">'+b+'</section></div>'
+let current=0,state=-1,warehouse=-1,term=''
+const show=(title,html)=>{$('#dt').textContent=title;$('#detail').innerHTML=html;$('dialog').showModal()}
+$('.close').onclick=()=>$('dialog').close()
+function detail(i){let r=stock[i];show(r[0],row('Mã hàng',r[1])+row('Danh mục',r[2])+row('Kho và vị trí',warehouses[r[3]]+' · '+r[4])+row('Lô minh họa','L0'+(i+1))+row('Chứng từ nhập mẫu','PN-00'+(i+1))+row('Thực tế',r[5])+row('Đặt giữ',r[6])+row('Không sử dụng',r[7])+row('Khả dụng',r[5]+' − '+r[6]+' − '+r[7]+' = '+avail(r))+'<p>Đơn vị tính là cái. Số dư thay đổi qua chứng từ kho.</p>')}
+function dashboard(){
+ $('#body').innerHTML='<div class="cards"></div><section class="box"><div class="tabs"></div><div class="toolbar"><div class="filter">'+icon('search')+'<input id="q" aria-label="Tìm hàng" placeholder="Tìm tên, mã hàng, lô hoặc vị trí…"></div><select id="wh" aria-label="Lọc kho"><option value="-1">Tất cả kho</option>'+warehouses.map(option).join('')+'</select></div><div class="scroll"><table><thead><tr><th>Sản phẩm</th><th>Kho / Vị trí</th><th class="number">Thực tế</th><th class="number">Đặt giữ</th><th class="number">Khóa</th><th class="number">Khả dụng</th><th>Trạng thái</th></tr></thead><tbody></tbody></table></div><div class="foot"></div></section>'
+ $('#q').value=term;$('#wh').value=warehouse;$('#wh').onchange=e=>{warehouse=+e.target.value;draw()};$('#q').oninput=e=>{term=e.target.value;draw()};draw()
+}
+function draw(){
+ let fold=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d')
+ let raw=stock.filter((r,i)=>(warehouse<0||r[3]===warehouse)&&fold([...r.slice(0,3),r[4],'L0'+(i+1)].join(' ')).includes(fold(term.trim())))
+ let list=raw.filter(r=>state<0||statusOf(r)===state),sum=f=>list.reduce((s,r)=>s+f(r),0),tot=[sum(r=>r[5]),sum(r=>r[6]),sum(r=>r[7]),sum(avail)]
+ $('.cards').innerHTML=['Tồn thực tế','Đang đặt giữ','Không sử dụng','Tồn khả dụng'].map((x,i)=>'<div class="card" style="--accent:'+['#497ca9','#9675c7','#d39742','#11806b'][i]+'"><div class="flex">'+x+'<span class="icon" style="'+(i<3?'color:var(--accent);background:'+['#e8f2fa','#f1eafa','#fff4df'][i]:'')+'">'+icon(['box','clock','lock','check'][i])+'</span></div><b>'+tot[i]+'</b><div class="sub">'+(i?Math.round(tot[i]*100/(tot[0]||1))+'% tồn thực tế':list.length+' mã hàng')+'</div><div class="bar"><i style="width:'+tot[i]*100/(tot[0]||1)+'%"></i></div></div>').join('')
+ $('.tabs').innerHTML=['Tất cả',...states].map((x,i)=>'<button class="'+(state===i-1?'active':'')+'" onclick="state='+(i-1)+';draw()">'+x+' <span>'+(i?raw.filter(r=>statusOf(r)===i-1).length:raw.length)+'</span></button>').join('')
+ $('tbody').innerHTML=list.map(r=>'<tr><td><button class="product link" onclick="detail('+stock.indexOf(r)+')"><span class="icon">'+icon(r[8])+'</span><span>'+r[0]+'<small>'+r[1]+' · '+r[2]+'</small></span></button></td><td>'+warehouses[r[3]]+'<br><span class="sub">'+r[4]+'</span></td>'+[r[5],r[6],r[7],avail(r)].map((n,i)=>'<td class="number '+(i===3?'qty':'')+'">'+n+'</td>').join('')+'<td><span class="badge s'+statusOf(r)+'">'+states[statusOf(r)]+'</span></td></tr>').join('')||'<tr><td colspan="7" class="hint">Không tìm thấy hàng phù hợp. Hãy đổi bộ lọc.</td></tr>'
+ $('.foot').innerHTML='<span>'+list.length+' kết quả · Đơn vị tính là cái</span><span>Sắp hết khi còn 1–10 cái (ngưỡng minh họa)</span>'
+}
+const notes={3:['Đối chiếu đơn mua với lượng được chấp nhận.','Nhập mẫu · PO-001','Số thực nhận','Số đạt kiểm tra','Chỉ phần đạt được cộng tồn. Serial trùng phải chuyển kiểm tra.'],
+4:['Kiểm tra lượng có thể giữ trước khi lập phiếu xuất.','Yêu cầu mẫu · SO-002','Số cần giữ','Thực xuất từ lần giữ này','Đặt giữ và xuất là hai thao tác riêng.'],
+5:['Theo dõi từ khi xuất tại nguồn đến khi nhận tại đích.','Điều chuyển mẫu · CK-003','Số gửi','Số đã nhận','Phần còn lại tiếp tục theo dõi trên đường hoặc chờ đối soát.'],
+6:['Đối soát giao dịch sau thời điểm chốt sổ.','Đợt mẫu · KK-004','Xuất sau chốt sổ','Thực đếm','Chỉ ghi điều chỉnh sau khi duyệt lý do và kiểm tra lại số liệu.'],
+8:['Kiểm tra nguồn hàng và ghi nhận tình trạng.','Phiếu trả mẫu · RT-005','Số trả','Số đề nghị cách ly','Phần còn lại chờ kiểm tra. Hàng trả chưa tự tăng khả dụng.']}
+function demo(i){
+ let [desc,ref,a,b,hint]=notes[i],initial={3:[10,9],4:[5,3],5:[4,3],6:[3,116],8:[3,1]}[i]
+ let field=(x,j)=>'<label>'+x+'<input type="number" min="0" step="1" id="v'+j+'" value="'+initial[j]+'"></label>'
+ $('#lead').textContent=desc
+ $('#body').innerHTML=cols('<h2>'+ref+'</h2><label>Sản phẩm<select id="sku">'+stock.map((r,j)=>option(r[1]+' · '+r[0],j)).join('')+'</select></label><div id="where"></div>'+field(a,0)+field(b,1)+'<button class="primary" id="preview">Kiểm tra số liệu</button>','<h2>Đối chiếu dự kiến</h2><output></output><p class="muted">'+hint+'</p><p>Thay đổi số lượng để thử. Bản mẫu chỉ tính toán tại chỗ.</p>')
+ function calc(){
+ let r=stock[+$('#sku').value],u=$('#v0').valueAsNumber,v=$('#v1').valueAsNumber,h=r[5],s=avail(r)
+ $('#where').textContent=warehouses[r[3]]+' · '+r[4]+(i===5?' → '+warehouses[1-r[3]]:'')
+ let ok=[u,v].every(n=>Number.isSafeInteger(n)&&n>=0&&n<=1000000)
+ let msg=!ok?'Nhập số nguyên từ 0 đến 1.000.000.':i!==6&&u===0?'Số lượng phải lớn hơn 0.':i!==6&&v>u?'Số thứ hai vượt số thứ nhất.':(i===4||i===5)&&u>s?'Chỉ còn '+s+' cái khả dụng.':i===6&&u>h?'Lượng xuất vượt số sổ.':''
+ $('output').innerHTML=msg?'<div role="alert">'+msg+'</div>':({
+ 3:row('Thực tế ban đầu',h)+row('Không đạt',u-v)+row('Thực tế sau nhận',h+v),
+ 4:row('Có thể giữ',s)+row('Còn giữ theo yêu cầu',u-v)+row('Tồn sau xuất',h-v)+row('Khả dụng sau giữ và xuất',s-u),
+ 5:row('Tồn nguồn sau gửi',h-u)+row('Đang chuyển',u-v)+row('Đích tăng',v),
+ 6:row('Số sổ lúc chốt',h)+row('Sau đối soát',h-u)+row('Chênh lệch đề nghị',v-(h-u)),
+ 8:row('Cách ly',v)+row('Chờ kiểm tra',u-v)+row('Tăng khả dụng',0)
+ })[i]
+ }
+ $('#preview').onclick=calc;$('#sku').onchange=calc;document.querySelectorAll('input').forEach(e=>e.oninput=calc);calc()
+}
+function page(i){
+ current=i;document.querySelectorAll('nav button').forEach((b,k)=>b.setAttribute('aria-current',k===i))
+ $('h1').textContent=i===0?'Tổng quan tồn kho':menu[i]
+ $('#lead').textContent=['Theo dõi số lượng theo kho và vị trí. Chọn tên sản phẩm để xem chi tiết.','Lọc theo mã hoặc danh mục để xem thông tin sản phẩm.','Phân bổ hàng giữa các vị trí trong kho.'][i]||''
+ $('#actions').innerHTML=''
+ if(i<2||i===7){
+  if(i===7)$('#lead').textContent='Tra lô L01 đến L08, chọn sản phẩm để xem nguồn và vị trí.'
+  $('#actions').innerHTML='<button id="reset">Xóa bộ lọc</button>'+($('#role').selectedIndex===0?'<button class="primary act" onclick="page(3)">'+icon('plus')+' Phiếu nhập mẫu</button>':'')
+  $('#reset').onclick=()=>{term='';state=warehouse=-1;dashboard()};dashboard()
+ }else if(i===2){
+  $('#body').innerHTML=cols(...warehouses.map((w,j)=>'<h2>'+w+'</h2><div>'+stock.filter(r=>r[3]===j).map(r=>row(r[4]+' · '+r[0],r[5]+' cái')).join('')+'</div><button onclick="warehouse='+j+';term=\'\';state=-1;page(0)">Xem tồn kho</button>'))
+ }else if(notes[i]){
+  demo(i)
+ }else if(i===9){
+  $('#body').innerHTML='<div class="box pad"><h2>Lô L01 · Bàn phím cơ K84</h2>'+row('PN-001 · Nhập ban đầu','+120 thực tế')+row('DH-001 · Đặt giữ','+25 đang giữ')+row('CL-001 · Cách ly','+5 bị khóa')+row('Khả dụng','90 cái')+'</div>'
+ }else{
+  let f=i===10
+  $('#body').innerHTML=cols('<h2>'+(f?'WHS-AI-01 · Nhu cầu theo tuần':'WHS-AI-02 · Đối soát biến động')+'</h2>'+row('Nguồn cần có',f?'Bán, hết hàng, khuyến mại và trả hàng':'Sổ kho và sự kiện đã xác minh')+row('Đầu ra',f?'P10, P50, P90 cho 4, 8, 12 tuần':'Điểm, thời gian và chứng từ liên quan')+'<button id="why">Xem điều kiện chạy</button>','<h2>Chưa có kết quả</h2><p class="muted">Chưa có dữ liệu được duyệt hoặc phiên bản mô hình đã huấn luyện.</p><p>'+(f?'Dự báo chỉ hỗ trợ lập kế hoạch.':'Cảnh báo cần được kiểm tra trước khi kết luận.')+'</p>')
+  $('#why').onclick=()=>show('Điều kiện dữ liệu','<p>'+(f?'20 chuỗi × 104 tuần hoặc tương đương hai mùa, giữ ít nhất 12 mốc cuối để kiểm thử.':'20 chuỗi × 180 mốc, 100 sự kiện đã xác minh, ít nhất 30 sự kiện kiểm thử.')+'</p>')
+ }
+}
+
+$('#role').onchange=()=>{let j=$('#role').selectedIndex;document.querySelectorAll('nav button').forEach((b,k)=>b.hidden=j===2&&![0,1,4,7].includes(k));page(0)}
+page(0)
+</script></body></html>
