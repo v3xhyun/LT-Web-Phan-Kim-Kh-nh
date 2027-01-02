@@ -4,11 +4,31 @@
 |---|---|---|
 | 1 | Khởi tạo dự án và GitHub | [Thiết lập trên máy nhóm](../REPOSITORY_SETUP.md) và [khai báo thay đổi](../CUSTOMIZATION.md) |
 | 1 | Phân tích tổng thể | [Ma trận 7 luồng, quyền, 3 sơ đồ quy trình và câu hỏi G0](01-Pham-vi.md) |
-| 2 | Thiết kế ERD | [5 sơ đồ, tra cứu chi tiết 24 bảng](ERD.html) |
+| 2 | Thiết kế ERD | [Sơ đồ tổng thể và chi tiết (PDF)](ERD.pdf) · [Bản chỉnh sửa (Draw.io)](ERD.drawio) · [Tra cứu 24 bảng (HTML)](ERD.html) |
 | 2 | Thiết kế database | [Quy ước và API](02-CSDL.md), [lược đồ thử](Schema.sql), [kiểm tra](KiemTra.py), [gỡ mô hình thử](Rollback.sql) |
 | 2 | Giao diện chung | [Mở bản mẫu 12 mục](Inventory.html) |
 
-Mở hai trang HTML từ thư mục đã giải nén bằng trình duyệt. Có thể in ERD thành 5 trang ngang. Đọc sơ đồ quy trình trong Markdown bằng GitHub hoặc trình xem hỗ trợ Mermaid.
+## Hướng dẫn xem sơ đồ ERD
+
+Sơ đồ cơ sở dữ liệu phân hệ Inventory gồm 24 bảng, 300 trường dữ liệu và 41 quan hệ khóa ngoại.
+
+| Định dạng | Mục đích sử dụng |
+|---|---|
+| [ERD.pdf](ERD.pdf) | Xem và in sơ đồ gồm 6 trang A3 ngang |
+| [ERD.drawio](ERD.drawio) | Xem và chỉnh sửa sơ đồ bằng Draw.io |
+| [ERD.html](ERD.html) | Tra cứu 5 sơ đồ và thông tin chi tiết 24 bảng |
+
+### Cấu trúc sơ đồ PDF và Draw.io
+
+- Trang 01 – Tổng quan quan hệ giữa 24 bảng.
+- Trang 02 – Danh mục và tồn kho.
+- Trang 03 – Nhập kho, chuyển kho và trả hàng.
+- Trang 04 – Giữ hàng và xuất kho.
+- Trang 05 – Kiểm kê và điều chỉnh tồn.
+- Trang 06 – Dự báo nhu cầu và phát hiện bất thường.
+
+Mở các tệp HTML bằng trình duyệt sau khi giải nén.
+Đọc sơ đồ quy trình trong Markdown bằng GitHub hoặc trình xem hỗ trợ Mermaid.
 
 ## Kết quả đã thử
 
