@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2027-01-02T02:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="inv-page-1" name="1. Danh mục và tồn kho">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t0_0" value="&lt;b&gt;categories&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;code : TEXT [NN]&lt;br&gt;name : TEXT [NN]&lt;br&gt;parent_id : INTEGER" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="330" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="t0_1" value="&lt;b&gt;products&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;category_id : INTEGER [NN]&lt;br&gt;sku : TEXT [NN]&lt;br&gt;name : TEXT [NN]&lt;br&gt;base_uom : TEXT [NN]&lt;br&gt;tracking : TEXT [NN]&lt;br&gt;source_ref : TEXT [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="50" width="330" height="218" as="geometry" />
+        </mxCell>
+        <mxCell id="t0_2" value="&lt;b&gt;warehouses&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;code : TEXT [NN]&lt;br&gt;name : TEXT [NN]&lt;br&gt;timezone : TEXT [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="390" width="330" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="t0_3" value="&lt;b&gt;warehouse_locations&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;warehouse_id : INTEGER [NN]&lt;br&gt;code : TEXT [NN]&lt;br&gt;usage : TEXT [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="390" width="330" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="t0_4" value="&lt;b&gt;product_batches&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;product_id : INTEGER [NN]&lt;br&gt;lot_code : TEXT [NN]&lt;br&gt;expires_on : TEXT" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="730" width="330" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="t0_5" value="&lt;b&gt;product_serials&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;product_id : INTEGER [NN]&lt;br&gt;batch_id : INTEGER&lt;br&gt;serial_code : TEXT [NN]&lt;br&gt;status : TEXT [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="730" width="330" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="t0_6" value="&lt;b&gt;inventories&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;location_id : INTEGER [NN]&lt;br&gt;product_id : INTEGER [NN]&lt;br&gt;batch_id : INTEGER&lt;br&gt;serial_id : INTEGER&lt;br&gt;tracking_key : TEXT [NN]&lt;br&gt;on_hand : INTEGER [NN]&lt;br&gt;reserved : INTEGER [NN]&lt;br&gt;blocked : INTEGER [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1070" width="330" height="254" as="geometry" />
+        </mxCell>
+        <mxCell id="t0_7" value="&lt;b&gt;stock_movements&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;inventory_id : INTEGER [NN]&lt;br&gt;event_key : TEXT [NN]&lt;br&gt;leg : INTEGER [NN]&lt;br&gt;source_type : TEXT [NN]&lt;br&gt;source_ref : TEXT [NN]&lt;br&gt;source_line : TEXT [NN]&lt;br&gt;source_version : TEXT [NN]&lt;br&gt;actor : INTEGER [NN]&lt;br&gt;posted_at : TEXT [NN]&lt;br&gt;effective_at : TEXT [NN]&lt;br&gt;delta_hand : INTEGER [NN]&lt;br&gt;delta_reserved : INTEGER [NN]&lt;br&gt;delta_blocked : INTEGER [NN]&lt;br&gt;delta_transit : INTEGER [NN]&lt;br&gt;reason : TEXT [NN]&lt;br&gt;reversal_id : INTEGER" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1070" width="330" height="398" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_0" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_0" target="t0_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_1" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_1" target="t0_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_2" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_3" target="t0_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_3" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_4" target="t0_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_4" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_5" target="t0_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_5" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_5" target="t0_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_6" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_6" target="t0_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_7" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_6" target="t0_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_8" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_6" target="t0_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_9" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_6" target="t0_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_10" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_7" target="t0_6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e0_11" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t0_7" target="t0_7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="inv-page-2" name="2. Nhập, chuyển và trả">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1_0" value="&lt;b&gt;stock_receipts&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;code : TEXT [NN]&lt;br&gt;source_ref : TEXT [NN]&lt;br&gt;source_version : INTEGER [NN]&lt;br&gt;status : TEXT [NN]&lt;br&gt;actor : INTEGER [NN]&lt;br&gt;request_key : TEXT [NN]&lt;br&gt;payload_hash : TEXT [NN]&lt;br&gt;reason : TEXT&lt;br&gt;original_ref : TEXT&lt;br&gt;warehouse_id : INTEGER [NN]&lt;br&gt;received_at : TEXT" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="330" height="308" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_1" value="&lt;b&gt;stock_receipt_details&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;receipt_id : INTEGER [NN]&lt;br&gt;line_no : INTEGER [NN]&lt;br&gt;inventory_id : INTEGER [NN]&lt;br&gt;uom : TEXT [NN]&lt;br&gt;factor : INTEGER [NN]&lt;br&gt;expected : INTEGER [NN]&lt;br&gt;received : INTEGER [NN]&lt;br&gt;accepted : INTEGER [NN]&lt;br&gt;rejected : INTEGER [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="50" width="330" height="272" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_2" value="&lt;b&gt;stock_transfers&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;code : TEXT [NN]&lt;br&gt;source_ref : TEXT [NN]&lt;br&gt;source_version : INTEGER [NN]&lt;br&gt;status : TEXT [NN]&lt;br&gt;actor : INTEGER [NN]&lt;br&gt;request_key : TEXT [NN]&lt;br&gt;payload_hash : TEXT [NN]&lt;br&gt;reason : TEXT&lt;br&gt;original_ref : TEXT&lt;br&gt;from_wh : INTEGER [NN]&lt;br&gt;to_wh : INTEGER [NN]&lt;br&gt;sent_at : TEXT&lt;br&gt;received_at : TEXT" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="390" width="330" height="344" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_3" value="&lt;b&gt;stock_transfer_details&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;transfer_id : INTEGER [NN]&lt;br&gt;line_no : INTEGER [NN]&lt;br&gt;from_inv : INTEGER [NN]&lt;br&gt;to_inv : INTEGER [NN]&lt;br&gt;sent : INTEGER [NN]&lt;br&gt;received : INTEGER [NN]&lt;br&gt;disputed : INTEGER [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="390" width="330" height="236" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_4" value="&lt;b&gt;stock_returns&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;code : TEXT [NN]&lt;br&gt;source_ref : TEXT [NN]&lt;br&gt;source_version : INTEGER [NN]&lt;br&gt;status : TEXT [NN]&lt;br&gt;actor : INTEGER [NN]&lt;br&gt;request_key : TEXT [NN]&lt;br&gt;payload_hash : TEXT [NN]&lt;br&gt;reason : TEXT&lt;br&gt;original_ref : TEXT&lt;br&gt;issue_line : INTEGER&lt;br&gt;inventory_id : INTEGER [NN]&lt;br&gt;qty : INTEGER [NN]&lt;br&gt;inspection : TEXT [NN]&lt;br&gt;decision : TEXT&lt;br&gt;approved_by : INTEGER" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="730" width="330" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="e1_0" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t1_1" target="t1_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1_1" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t1_3" target="t1_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" value="&lt;b&gt;Tham chiếu sang nhóm sơ đồ khác&lt;/b&gt;&lt;br&gt;inventories, stock_issue_details, warehouses" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1080" width="500" height="75" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="inv-page-3" name="3. Giữ hàng và xuất kho">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2_0" value="&lt;b&gt;reservations&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;code : TEXT [NN]&lt;br&gt;source_ref : TEXT [NN]&lt;br&gt;source_version : INTEGER [NN]&lt;br&gt;status : TEXT [NN]&lt;br&gt;actor : INTEGER [NN]&lt;br&gt;request_key : TEXT [NN]&lt;br&gt;payload_hash : TEXT [NN]&lt;br&gt;reason : TEXT&lt;br&gt;original_ref : TEXT&lt;br&gt;warehouse_id : INTEGER [NN]&lt;br&gt;expires_at : TEXT" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="330" height="308" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_1" value="&lt;b&gt;reservation_details&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;reservation_id : INTEGER [NN]&lt;br&gt;line_no : INTEGER [NN]&lt;br&gt;inventory_id : INTEGER [NN]&lt;br&gt;uom : TEXT [NN]&lt;br&gt;factor : INTEGER [NN]&lt;br&gt;requested : INTEGER [NN]&lt;br&gt;held : INTEGER [NN]&lt;br&gt;released : INTEGER [NN]&lt;br&gt;issued : INTEGER [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="50" width="330" height="272" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_2" value="&lt;b&gt;stock_issues&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;code : TEXT [NN]&lt;br&gt;source_ref : TEXT [NN]&lt;br&gt;source_version : INTEGER [NN]&lt;br&gt;status : TEXT [NN]&lt;br&gt;actor : INTEGER [NN]&lt;br&gt;request_key : TEXT [NN]&lt;br&gt;payload_hash : TEXT [NN]&lt;br&gt;reason : TEXT&lt;br&gt;original_ref : TEXT&lt;br&gt;warehouse_id : INTEGER [NN]&lt;br&gt;issued_at : TEXT" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="390" width="330" height="308" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_3" value="&lt;b&gt;stock_issue_details&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;issue_id : INTEGER [NN]&lt;br&gt;reservation_line : INTEGER [NN]&lt;br&gt;line_no : INTEGER [NN]&lt;br&gt;inventory_id : INTEGER [NN]&lt;br&gt;uom : TEXT [NN]&lt;br&gt;factor : INTEGER [NN]&lt;br&gt;issued : INTEGER [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="390" width="330" height="236" as="geometry" />
+        </mxCell>
+        <mxCell id="e2_0" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t2_1" target="t2_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2_1" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t2_3" target="t2_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2_2" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t2_3" target="t2_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" value="&lt;b&gt;Tham chiếu sang nhóm sơ đồ khác&lt;/b&gt;&lt;br&gt;inventories, warehouses" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="740" width="500" height="75" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="inv-page-4" name="4. Kiểm kê và điều chỉnh">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t3_0" value="&lt;b&gt;stock_counts&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;code : TEXT [NN]&lt;br&gt;source_ref : TEXT [NN]&lt;br&gt;source_version : INTEGER [NN]&lt;br&gt;status : TEXT [NN]&lt;br&gt;actor : INTEGER [NN]&lt;br&gt;request_key : TEXT [NN]&lt;br&gt;payload_hash : TEXT [NN]&lt;br&gt;reason : TEXT&lt;br&gt;original_ref : TEXT&lt;br&gt;warehouse_id : INTEGER [NN]&lt;br&gt;scope_ref : TEXT [NN]&lt;br&gt;snapshot_at : TEXT [NN]&lt;br&gt;cutoff_rule : TEXT [NN]&lt;br&gt;last_movement : INTEGER" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="330" height="362" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_1" value="&lt;b&gt;stock_count_details&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;count_id : INTEGER [NN]&lt;br&gt;inventory_id : INTEGER [NN]&lt;br&gt;attempt : INTEGER [NN]&lt;br&gt;snapshot_qty : INTEGER [NN]&lt;br&gt;delta : INTEGER [NN]&lt;br&gt;counted : INTEGER [NN]&lt;br&gt;counted_at : TEXT [NN]&lt;br&gt;counter : INTEGER [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="50" width="330" height="254" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_2" value="&lt;b&gt;stock_adjustments&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;code : TEXT [NN]&lt;br&gt;source_ref : TEXT [NN]&lt;br&gt;source_version : INTEGER [NN]&lt;br&gt;status : TEXT [NN]&lt;br&gt;actor : INTEGER [NN]&lt;br&gt;request_key : TEXT [NN]&lt;br&gt;payload_hash : TEXT [NN]&lt;br&gt;reason : TEXT&lt;br&gt;original_ref : TEXT&lt;br&gt;count_line : INTEGER [NN]&lt;br&gt;approved_delta : INTEGER [NN]&lt;br&gt;approver : INTEGER&lt;br&gt;approved_at : TEXT&lt;br&gt;movement_id : INTEGER" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="390" width="330" height="362" as="geometry" />
+        </mxCell>
+        <mxCell id="e3_0" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t3_1" target="t3_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3_1" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t3_2" target="t3_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note3" value="&lt;b&gt;Tham chiếu sang nhóm sơ đồ khác&lt;/b&gt;&lt;br&gt;inventories, stock_movements, warehouses" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="740" width="500" height="75" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="inv-page-5" name="5. Hai tác vụ AI">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t4_0" value="&lt;b&gt;demand_forecasts&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;warehouse_id : INTEGER [NN]&lt;br&gt;requester : INTEGER [NN]&lt;br&gt;request_key : TEXT [NN]&lt;br&gt;snapshot_hash : TEXT [NN]&lt;br&gt;source_version : TEXT [NN]&lt;br&gt;schema_version : TEXT [NN]&lt;br&gt;cutoff : TEXT [NN]&lt;br&gt;model_version : TEXT [NN]&lt;br&gt;checkpoint_hash : TEXT [NN]&lt;br&gt;job_ref : TEXT [NN]&lt;br&gt;status : TEXT [NN]&lt;br&gt;error_code : TEXT&lt;br&gt;horizon_set : TEXT [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="330" height="344" as="geometry" />
+        </mxCell>
+        <mxCell id="t4_1" value="&lt;b&gt;forecast_results&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;forecast_id : INTEGER [NN]&lt;br&gt;product_id : INTEGER [NN]&lt;br&gt;weeks : INTEGER [NN]&lt;br&gt;target_week : TEXT [NN]&lt;br&gt;p10 : INTEGER [NN]&lt;br&gt;p50 : INTEGER [NN]&lt;br&gt;p90 : INTEGER [NN]&lt;br&gt;censored : INTEGER [NN]&lt;br&gt;decision : TEXT&lt;br&gt;reviewer : INTEGER&lt;br&gt;decided_at : TEXT&lt;br&gt;reason : TEXT" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="50" width="330" height="326" as="geometry" />
+        </mxCell>
+        <mxCell id="t4_2" value="&lt;b&gt;anomaly_detections&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;warehouse_id : INTEGER [NN]&lt;br&gt;requester : INTEGER [NN]&lt;br&gt;request_key : TEXT [NN]&lt;br&gt;snapshot_hash : TEXT [NN]&lt;br&gt;source_version : TEXT [NN]&lt;br&gt;schema_version : TEXT [NN]&lt;br&gt;cutoff : TEXT [NN]&lt;br&gt;model_version : TEXT [NN]&lt;br&gt;checkpoint_hash : TEXT [NN]&lt;br&gt;job_ref : TEXT [NN]&lt;br&gt;status : TEXT [NN]&lt;br&gt;error_code : TEXT&lt;br&gt;window_start : TEXT [NN]&lt;br&gt;window_end : TEXT [NN]&lt;br&gt;threshold_version : TEXT [NN]" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="390" width="330" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="t4_3" value="&lt;b&gt;anomaly_alerts&lt;/b&gt;&lt;br&gt;id : INTEGER [PK]&lt;br&gt;scope : TEXT [NN]&lt;br&gt;version : INTEGER [NN]&lt;br&gt;detection_id : INTEGER [NN]&lt;br&gt;product_id : INTEGER [NN]&lt;br&gt;event_ref : TEXT [NN]&lt;br&gt;score : REAL [NN]&lt;br&gt;confidence : REAL [NN]&lt;br&gt;indicator : TEXT [NN]&lt;br&gt;evidence_ref : TEXT [NN]&lt;br&gt;start_at : TEXT [NN]&lt;br&gt;end_at : TEXT [NN]&lt;br&gt;decision : TEXT&lt;br&gt;reviewer : INTEGER&lt;br&gt;decided_at : TEXT&lt;br&gt;reason : TEXT" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=8;fillColor=#ffffff;strokeColor=#3b6b8c;fontColor=#1f2937;fontSize=12;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="390" width="330" height="344" as="geometry" />
+        </mxCell>
+        <mxCell id="e4_0" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t4_1" target="t4_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4_1" value="scope,id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;endArrow=ERoneToMany;endFill=0;fontSize=10;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="t4_3" target="t4_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note4" value="&lt;b&gt;Tham chiếu sang nhóm sơ đồ khác&lt;/b&gt;&lt;br&gt;products, warehouses" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="740" width="500" height="75" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
